@@ -2,7 +2,7 @@
 
 Run meetings that end with decisions and owners. Use when meetings multiply, decisions stall, or updates could have been messages. Covers purpose and decision needed in the invite, or cancel it; pre-read instead of presenting; one owner per action with a date, read back before ending; default 25 or 50 minutes. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
+Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
 ## Install
 
@@ -10,9 +10,7 @@ Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com
 npx skills add aruntito/meetings-end
 ```
 
-Or install the full kit: `npx skills add aruntito/skills --all`
-
-Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+Full kit: `npx skills add aruntito/skills --all`. Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
 
 ## The skill, explained
 
@@ -47,7 +45,7 @@ Use meetings-end when meetings multiply, decisions stall, or updates could have 
 
 **Who:** Anyone doing this work with an AI agent, especially when meetings multiply, decisions stall, or updates could have been messages, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 12 method steps below in order, starting with: Purpose and decision needed in the invite, or cancel it. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 6 method steps below in order, starting with: Purpose and decision needed in the invite, or cancel it. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when meetings multiply, decisions stall, or updates could have been messages. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -68,22 +66,22 @@ Read it top to bottom. Each box in meetings end must leave evidence the next box
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are meetings multiply, decisions stall, or updates could have been messages. A careful run:
 
-1. Purpose and decision needed in the invite, or cancel it.
-2. Pre-read instead of presenting; meeting time is for disagreement and decisions.
-3. One owner per action with a date, read back before ending.
-4. Default 25 or 50 minutes; Parkinson fills whatever you book.
-5. Notes shared same day: decisions, owners, deadlines, open questions.
-6. Recurring meetings re-justify themselves monthly or die.
+1. Purpose and decision needed in the invite, or cancel it.. Evidence noted before moving on.
+2. Pre-read instead of presenting; meeting time is for disagreement and decisions.. Evidence noted before moving on.
+3. One owner per action with a date, read back before ending.. Evidence noted before moving on.
+4. Default 25 or 50 minutes; Parkinson fills whatever you book.. Evidence noted before moving on.
+5. Notes shared same day: decisions, owners, deadlines, open questions.. Evidence noted before moving on.
+6. Recurring meetings re-justify themselves monthly or die.. Evidence noted before moving on.
 
-The output is the meetings end result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+The output is the meetings-end result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Status updates belong in writing; meetings are for unblocking.
-- If the decision maker is absent, reschedule, do not simulate.
-- Teach the reflex: decision named, owners dated, notes same day.
+- Ignoring this rule: status updates belong in writing; meetings are for unblocking.
+- Ignoring this rule: if the decision maker is absent, reschedule, do not simulate.
+- Ignoring this rule: teach the reflex: decision named, owners dated, notes same day.
 
 ## Finish checklist
 
@@ -101,13 +99,13 @@ The output is the meetings end result plus its evidence trail: checked, changed,
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Method steps: 6. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 15. Description length: 524 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 9. Description length: 523 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for meetings end: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -132,9 +130,9 @@ You get at the end: the meetings end work finished, proof it was checked live, o
 
 ## Common mistakes
 
-- Status updates belong in writing; meetings are for unblocking.
-- If the decision maker is absent, reschedule, do not simulate.
-- Teach the reflex: decision named, owners dated, notes same day.
+- Rushing past step 1 (purpose and decision needed in the invite, or cancel it.) because the output already looks finished.
+- Rushing past step 2 (pre-read instead of presenting; meeting time is for disagreement and decisions.) because the output already looks finished.
+- Rushing past step 3 (one owner per action with a date, read back before ending.) because the output already looks finished.
 
 ## If it goes wrong
 
@@ -152,10 +150,6 @@ Stop before the damage spreads. For meetings-end, first protect what cannot be r
 
 Pair meetings-end with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
-## Complete kit
-
-This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
-
 ## License
 
-MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
+MIT. By Arun Dharavath, Founder and CEO of TITORA.
